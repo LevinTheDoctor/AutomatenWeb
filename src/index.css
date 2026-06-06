@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    @apply antialiased bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  /* Custom scrollbar for a modern look */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-300/50 dark:bg-slate-700/50 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
+  }
+
+  /* Global Toast Overrides for Dark Mode */
+  [class*="toast"], [role="status"] {
+    @apply dark:bg-slate-900 dark:text-slate-100 dark:border dark:border-slate-800 dark:shadow-2xl !important;
+  }
+  [class*="toast"] svg, [role="status"] svg {
+    @apply dark:text-indigo-400 !important;
+  }
+}
+
+#root {
+  display: contents;
+}
