@@ -25,11 +25,14 @@
   }
 
   /* Global Toast Overrides for Dark Mode */
-  [class*="toast"], [role="status"] {
-    @apply dark:bg-slate-900 dark:text-slate-100 dark:border dark:border-slate-800 dark:shadow-2xl !important;
+  .dark [class*="toast"], .dark [role="status"] {
+    background-color: rgb(15 23 42) !important;
+    color: rgb(241 245 249) !important;
+    border: 1px solid rgb(30 41 59) !important;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25) !important;
   }
-  [class*="toast"] svg, [role="status"] svg {
-    @apply dark:text-indigo-400 !important;
+  .dark [class*="toast"] svg, .dark [role="status"] svg {
+    color: rgb(129 140 248) !important;
   }
 }
 
